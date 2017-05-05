@@ -94,10 +94,12 @@ See Outputs
 
  ## 5.1 Outputs
 
-iBatis
-![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ibatis/master/mybatis.png)
-MyBatis
-iBatis.NET
+**iBatis**
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ibatis/screenshots/iBatis.jpg)
+**MyBatis**
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ibatis/screenshots/MyBatis.jpg)
+**iBatis.NET**
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ibatis/screenshots/iBatis.NET.jpg)
 
  ## 5.2 Objects
 
