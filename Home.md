@@ -1,171 +1,129 @@
-    Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Please insert here the name of the Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
+> Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Please insert here the name of the Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
-    Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
+> Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
-1. Description
+ # 1. Description
 
-The Extension should be used in the following situations:Please indicate here in which situations the Extension should be installed and used
-
-The Extension is a (please indicate here the type of Extension UA, UI, Report Template, ...)
-
-Since UA / UI, the Extension is intended to extend the technology coverage of CAST AIP for the following technology: please indicate here a short description of the third party technology covered, what the third party technology is used for, what type of technical environment it represents.
-1.1 Version
+This extension analyzes iBatis, MyBatis and iBatis.NET. The Extension should be used in the following situation: iBatis is used to manage the communication to the database.
+ ## 1.1 Version
 
 The table below indicates the current version of the Extension and history of versions.
 
-    Version:
-    Date:
-    Key Notes:
+ * Version: 1.0.3
+ * Date: 05/03/2017
+ * Key Notes: Current Version
 
-1.2 Use Cases
+ ## 1.2 Use Cases
 
-The Extension is covering the following use cases: please indicate here the Use cases of the Extension. In particular, in case of UA / UI, extension of technology coverage, please fill in the table below:
+ * Technology: iBatis
+ * Techno Type: JEE, .NET
+ * KD: Yes
+ * FP Count: Yes
+ * Sizing: No
+ * Quality: No
 
-    Technology:
-    Techno Type:
-    KD:
-    FP Count:
-    Sizing:
-    Quality:
-
-2. Compatibility
-2.1 CAST AIP Compatibility
+ # 2. Compatibility
+ ## 2.1 CAST AIP Compatibility
 
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
 
-    CAST AIP Release:
-    Has previously worked:
-    In Version of Extension:
+ * CAST AIP Release: 7.3.x Where X>=7.3.6
+ * Has previously worked: Yes
+ * In Version of Extension: 1.0.3
 
-2.2 Other Technology Compatibility
+ ## 2.2 Other Technology Compatibility
 
-The Extension has been implemented in the following context:
+No additional information is available
 
-    Please indicate here the list of technical environment with versions of platforms, products, components, including versions, present in the environment where Extension has been implemented
-    Please also indicate here the list of technical environment where Extension should work
+ ## 2.3 Recent Implementation
 
-2.3 Recent Implementation
+ * 8.0, 8.1, 8.2 at various customers for both JEE and .NET.
 
-Please indicate here where the current version of the Extension has also been used, where and when: versions of CAST AIP, versions of technology, Use Case, quarter & year
-
-Please indicate here, using past documentation of the Extension, where past versions of the Extension have also been used, where and when: version of Extension, versions of CAST AIP, versions of technology, Use Case, quarter & year
-
-If no data is available, please indicate here a sentence: WARNING – no recent usage of the Extension.
-3. Prerequisites & Installation
-3.1 Prerequisites
+ # 3. Prerequisites & Installation
+ ## 3.1 Prerequisites
 
 The following table gives the complete list of technical prerequisites to be met before installing the Extension:
 
-    An installation of any compatible release of CAST AIP (see table above)
-    Mention more, if any
+ * An installation of any compatible release of CAST AIP (see table above)
 
-3.2 Installation Instructions
+ ## 3.2 Installation Instructions
+    
+ * Download the extension from CAST Extension Downloader
+   * The CAST Extension Downloader is provided along with the CAST Installation
+ * Install with CAST Server Manager
+   * Installing an extension with new CAST Schemas
+     * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
+     * Click Schema Installation or Database Installation on the toolbar
+     * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
+     * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
+     * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+     * Once extension is selected for installation, click the Next button to continue.
+     * The CAST schema installation options will now be displayed.
+     * Click to Proceed to start the installation.
+     * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+   * Installing an extension with existing CAST schemas
+     * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
+     * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
+     * You must install the extensions to all the schemas used by your target Application Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
+     * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
+     * Once extension is selected for installation, click the Next button to continue
+     * The CAST schema installation options will now be displayed
+     * Click to Proceed to start the installation
+     * On completion of the CAST schema installation process, your chosen extensions will also have been installed
 
-    Please indicate here the technical steps to install the Extension.
+ # 4. How to Use
+ ## 4.1 Features and Environment
 
-    We should avoid linking by default to CAST Standard documentation.
+The extension will analyze the iBatis xml files and create corresponding objects defined in them along with links to and from the objects involved in the iBatis framework. Using the extension creates the links from the JEE and/or .NET code to the database. There's no specific configuration to put in place in CMS for this to happen.
 
-Installation steps should be as precise a possible: documentation can include an anonymized example with screen capture on installation steps
-4. How to Use
-4.1 Features and Environment
+ ## 4.2 Analysis Strategy
 
-Please include a section indicating:
+When the extension is installed, iBatis files will be processed by the JEE and .NET analyzers should they find any.
 
-    the features of the Extension
-    the benefits of using the Extension
-    the context in which the Extension should be used
-    in which steps of the application analysis process the Extension CAST product where the Extension should be used
-    the technical environment where the Extension should be used
-    if working in conjunction with 3rd party technology, the nature of the technology and what it does
+ ## 4.3 Extension of Technology Coverage, with UA/UI
 
-4.2 Analysis Strategy
+Not Applicable
 
-Please indicate here all specific elements that the CAST AI Administrator needs to understand to use this Extension in the analysis configuration process
-4.3 Extension of Technology Coverage, with UA/UI
+ ## 4.4 Documentation History
 
-In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
-Packaging and delivering source code of specific technology
+No additional information is available
 
-The following points indicate how to extract source code, give instructions for source code delivery, all elements that are to be given to a technology Subject Matter Expert who has access and authorizations to source code repositories:
+ # 5. What Results Can be Expected
 
-    Please indicate the types of directory/files/packages expected with their naming convention/extensions together with a short description of what it is
-    Please explain how to include the targeted database, and explain how other databases should be handled
-    Please indicate other specifics required for delivering the source code
-    Please indicate additional technology plug-ins that need to be installed to deliver the source code
-    Please refer to any public URL that can give specific documentation on source code structure and extraction
+See Outputs
 
-Pre-processors for UAs/UIs
+ ## 5.1 Outputs
 
-In case of the presence of a pre-processor for the UA/UI, please provide details on how to use:
+iBatis
+MyBatis
+iBatis.NET
 
-    How to extract from the technical page
-    How to install
-    How to use
-    Specific recommendations
+ ## 5.2 Objects
 
-Analyzing source code of specific technology
+See Outputs
 
-    Please indicate how the metric tree and meta model have been created (using xls file or other method) and how to operate
-    Please indicate how to use the Extension in the Analysis process, in particular what are the technology on top, what needs to be done in Transaction Configuration
+ ## 5.3 Links
 
-4.4 Documentation History
+See Outputs
 
-The historical documentation of the Extension is placed in the technical package under location: please indicate here the location of the package where historical doc can be found.
+ ## 5.4 Quality Rules
 
-This historical information might not be relevant to the current version, but is present in the package for reference. In particular, you will find historical elements on: please indicate here a summary of past documentation present in the package, even if not proven/tested in latest implementation + please indicate in particular if there are historical procedures for other databases even if not primary target (CSS, Oracle,SQL).
-5. What Results Can be Expected
+No Quality Rules
 
-Once the Extension has been used in the CAST AIP analysis/snapshot process, this sections describes the typical outputs, results that can be expected, depending on the extension type. It present, the typical outputs, objects and links in case of extension of technology coverage that can be displayed in CAST Enlighten, the list of Quality rules that can be added.
-5.1 Outputs
+ # 6. Known Limitations
+ ## 6.1 Limitations
 
-Please indicate in this section the typical anonymized outputs expected from the Extension (screen captures are welcome)
-5.2 Objects
+None
 
-Please indicate below the specific objects highlighted by the Extension in case of extension of technology coverage.
+ ## 6.2 Possible Evolution
 
-    Icon:
-    Description:
+None
 
-This translates to the following in CAST Enlighten:
-5.3 Links
+ # 7. Components Present in the Package
 
-Please indicate below the specific links highlighted by the Extension in case of extension of technology coverage.
+ * iBatisMetaModel.xml - Additional properties storing iBatis information
+ * main.py, endApp.py - Python processing of the iBatis files
 
-    Source
-    Link Type
-    Target
-    Example
-
-5.4 Quality Rules
-
-Please list below all the quality rules that are made available by the Extension in case of extension of technology coverage.
-Please refer to an attached document, if any.
-6. Known Limitations
-6.1 Limitations
-
-Please list below all the limitations of the Extension. The information should be as objective as possible. The smaller the extension, the better the documentation should be to indicate all limitations.
-
-    Lamda expressions are not linked with xyz artifact right now
-    The limitation impacts the implementations where framework is used for abc functionality
-    if no limitations are listed, it means that limitations are not documented
-
-6.2 Possible Evolution
-
-Please list below the next features expected in the next version of the Extension.
-7. Components Present in the Package
-
-The following list indicates all the elements/components of the technical package.
-
-    Please indicate here (in a list) the list of components present in the technical package
-    Please indicate here (in a list) the list of directories present in the technical package
-
-Number of files present in the technical package: please indicate here the total number of files present in the technical package.
-
-Development language and technology used to build the Field Extension:
-
-    Please indicate here the development language, SDKs, APIs used to build the Extension
-    In particular, in case of UA/UI, in case of presence of a pre-processor, please indicate the components of pre-processor: source code (mandatory) and binary (both are mandatory), how to build
-
-8. Version of Documentation Used
+ # 8. Version of Documentation Used
 
 Version 2.1 of "Extension - Template description page" is used for this document.
